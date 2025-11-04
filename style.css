@@ -1,0 +1,23 @@
+header {
+    background-image: url(Assets/image-header.png);
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+nav {
+    padding: 24px;
+
+    li {
+        display: inline-block;
+    }
+    a {
+        text-decoration: none;
+    }
+    ul {
+        display: inline-block;
+        float: right;
+    }
+}
+*{
+    margin: 0;
+}
